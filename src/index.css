@@ -1,0 +1,173 @@
+
+ body{
+ background-image: url("./assets/todo-list-background.jpg");
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin: 0;
+  min-height: 100vh;
+margin: auto;
+ }
+.to-do-list{
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+h1{
+  background: linear-gradient(to right, black, #e52e71, #918e8a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 4rem;
+  color: hsl(0, 0%, 97%);
+}
+button{
+  font-size: 1.7rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+.add-button{
+  background:linear-gradient(to right, rgb(34, 211, 34), green, #208806);
+}
+.add-button:hover{
+  background-color: hsl(125, 47%, 44%);}
+
+  .delete-button{
+  background: linear-gradient(to right, hsl(10, 89%, 50%), hsl(10, 89%, 40%));
+}
+.delete-button:hover{
+  background-color: hsl(10, 89%, 40%);
+}
+
+  .move-button{
+  background: linear-gradient(to right, hsl(187, 80%, 28%), hsl(204, 68%, 40%));
+}
+.move-button:hover{
+  background-color: hsl(204, 94%, 36%);
+}
+input[type="text"]{
+  font-size: 1.5rem;
+  padding: 10px;
+  border: 2px solid #8a8a8a;
+  border-radius: 5px;
+  color: #1b1b1bce;
+}
+ol{
+  padding: 0;
+
+}
+li{
+  width: 60%;
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 15px;
+  background:linear-gradient(to right, hsla(0, 0%, 97%, 0), hsl(0, 0%, 90%));
+  border: 3px solid hsl(0, 0%, 77%);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px auto;
+}
+.text{
+  background: linear-gradient(to right, black, blue, #e52e71);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  flex-grow: 1;
+  text-align: left;
+  padding-left: 10px;
+}
+.delete-button, .move-button{
+  padding: 8px 12px;
+  font-size: 1.4rem;
+  margin-left: 10px;
+
+}
+@media (max-width: 800px) {
+  h1{
+    font-size: 3.5rem;
+  }
+  button{
+    font-size: 1.5rem;
+    padding: 9px 18px;
+  }
+  input[type="text"]{
+    font-size: 1.4rem;
+    padding: 9px;
+  }
+  li{
+    width: 80%;
+    font-size: 1.7rem;
+    padding: 12px;
+  }
+  .delete-button, .move-button{
+    padding: 7px 11px;
+    font-size: 1.2rem;
+    margin-left: 8px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  h1{
+    font-size: 2.5rem;
+  }
+  button{
+    font-size: 1.2rem;
+    padding: 8px 16px;
+  }
+  input[type="text"]{
+    font-size: 1.2rem;
+    padding: 8px;
+  }
+  li{
+    width: 100%;
+    font-size: 1.3rem;
+    padding: 6px;
+    padding-left: 0;
+    margin: 5px 0;
+  }
+  .delete-button, .move-button{
+    padding: 6px 10px;
+    font-size: 1rem;
+    margin-left: 5px;
+  }
+  .to-do-list{
+  margin-top: 10px;
+}
+body{
+  padding: 0 10px;
+}
+}
+
+@media (max-width: 375px) {
+  h1{
+    font-size: 2rem;
+  }
+  button{
+    font-size: 1rem;
+    padding: 6px 12px;  
+  }
+  input[type="text"]{
+    font-size: 1rem;
+    padding: 6px;
+  }
+  li{
+    font-size: 1rem;
+    padding: 4px;
+    padding-left: 0;
+    margin: 4px -4px;
+  }
+  .delete-button, .move-button{
+    padding: 4px 8px;
+    font-size: 0.9rem;
+    margin-left: 3px;
+  }
+  
+}
